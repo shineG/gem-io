@@ -11,7 +11,7 @@ cover:
 homepage:
   - position: "tag-section"
     section: "漫行in東京"
-    priority: 3
+    priority: 2
     featured: false
 comments: true
 showToc: false
