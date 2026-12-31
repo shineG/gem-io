@@ -1,5 +1,5 @@
 ---
-title: "明年繼續戰鬥！"
+title: "2027年繼續戰鬥！"
 date: 2026-12-31
 draft: false
 description: "無限正義II式（HG 1/144） & 自由Ver.GCP（RG 1/144 上海基地限定）"
